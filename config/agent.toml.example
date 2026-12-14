@@ -1,0 +1,24 @@
+# Copy this file to agent.toml and fill in api_key locally.
+# config/agent.toml is ignored by Git because it contains a secret.
+
+[llm]
+provider = "deepseek"
+model = "deepseek-flash"
+base_url = "https://api.deepseek.com"
+api_key = "replace-me"
+timeout_seconds = 30
+max_retries = 3
+temperature = 0.7
+# max_tokens = 4096
+
+[context]
+# The provider context window and local compaction policy. Raw history remains in memory.
+enabled = true
+context_window_tokens = 100000
+compact_threshold = 0.8
+keep_recent_tokens = 20000
+
+# Optional: use a faster/cheaper model for Top-5 memory recall and background memory extraction.
+# Unset connection fields (provider, api_key, base_url) are inherited from [llm].
+# [memory_llm]
+# model = "deepseek-flash"

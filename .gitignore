@@ -1,0 +1,32 @@
+# Python virtualenvs & caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+
+# Secrets & local runtime data (NEVER commit)
+.env
+config/agent.toml
+.koi_agent/
+.my_code_agent/
+
+# IDE & OS metadata
+.idea/
+.DS_Store
+
+# Desktop dependencies & build artifacts
+desktop/node_modules/
+desktop/dist/
+
+# Third-party reference repos (study only, NEVER commit)
+1.my-pi-agent-main/
+1.claudecode源码(仅用于学习交流)/
+
+# Development-only artifacts excluded from public repo
+frontend/
+tests/
+examples/
+requirements.txt
+uv.lock
+THIRD_PARTY_NOTICES.md
