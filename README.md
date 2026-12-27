@@ -93,7 +93,7 @@ npm start
 
 ### 未来计划
 
-- [ ] **权威基准评测**：接入 Harbor 框架，完成 Terminal-Bench 2.0（89 题）全量基线测评。
+- [x] **权威基准评测**：接入 Harbor 框架，完成 Terminal-Bench 2.0（89 题）全量基线测评（**73 / 89，82.02%**，原始脱敏结果见 [REPORT.md](eval/results/REPORT.md)，三方对比报告见 [COMPARISON_REPORT.md](eval/results/COMPARISON_REPORT.md)，注：该对比报告基于实测日志由 AI 总结生成）。
 - [ ] **基于评测结果调优**：结合评测轨迹与失败案例，针对性优化提示词、工具策略与上下文管理。
 - [ ] **可扩展体系（Hooks / Skills / MCP）**：引入生命周期钩子（Hooks）、自定义 `SKILL.md` 渐进式加载与 MCP 工具协议接入。
 - [ ] **子智能体与记忆自进化**：引入轻量 Subagent 委派、定期记忆整理与可复用工作流自动沉淀。
@@ -102,4 +102,4 @@ npm start
 
 ### 致谢
 
-架构设计与工程实践参考了 [Claude Code](https://github.com/anthropics/claude-code)、[Pi Agent](https://github.com/badlogic/pi-mono) 等优秀开源与工程项目。
+架构设计与工程实践参考了 [Claude Code](https://github.com/anthropics/claude-code)、[Pi Agent](https://github.com/badlogic/pi-mono)、[my-pi-agent](https://github.com/zxj-2023/my-pi-agent) 等优秀开源与工程项目。

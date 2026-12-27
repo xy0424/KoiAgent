@@ -71,7 +71,7 @@ npm start
 
 ### Roadmap
 
-- [ ] **Benchmark Evaluation**: Integrate with Harbor to run the full 89-task Terminal-Bench 2.0 baseline.
+- [x] **Benchmark Evaluation**: Integrate with Harbor to run the full 89-task Terminal-Bench 2.0 baseline (**73 / 89, 82.02%** — see raw sanitized results in [REPORT.md](eval/results/REPORT.md) and the 3-way comparison report in [COMPARISON_REPORT.md](eval/results/COMPARISON_REPORT.md); note: the comparison report is AI-summarized from verified evaluation logs).
 - [ ] **Evaluation-Driven Tuning**: Analyze evaluation trajectories and failures to iteratively improve prompts, tool handling, and context management.
 - [ ] **Extensibility (Hooks / Skills / MCP)**: Add lifecycle hooks, progressive `SKILL.md` loading, and Model Context Protocol (MCP) tool support.
 - [ ] **Subagents & Self-Improving Memory**: Add lightweight subagent delegation, periodic memory consolidation, and automatic skill distillation.
@@ -80,4 +80,4 @@ npm start
 
 ### Acknowledgements
 
-Architectural design and engineering practices were informed by [Claude Code](https://github.com/anthropics/claude-code), [Pi Agent](https://github.com/badlogic/pi-mono), and other open-source engineering projects.
+Architectural design and engineering practices were informed by [Claude Code](https://github.com/anthropics/claude-code), [Pi Agent](https://github.com/badlogic/pi-mono), [my-pi-agent](https://github.com/zxj-2023/my-pi-agent), and other open-source engineering projects.
