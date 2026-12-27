@@ -20,9 +20,13 @@
 
 ### Motivation
 
-Most popular open-source coding agents come from the TypeScript ecosystem, while pure-Python implementations are relatively rare—and many Python projects wrap heavy orchestration frameworks like LangChain or LangGraph, turning the runtime into a black box where core principles and engineering trade-offs are hard to verify firsthand.
+I started building KoiAgent neither to simply clone an existing coding agent nor to pile on more features.
 
-To deeply study the harness design behind classic agents like [Claude Code](https://github.com/anthropics/claude-code) and [Pi Agent](https://github.com/badlogic/pi-mono), I built **KoiAgent** from scratch together with AI—free of heavy agent frameworks—implementing and verifying the ReAct loop, context compaction, tool concurrency, error recovery, and cross-session memory firsthand.
+While exploring [Claude Code](https://github.com/anthropics/claude-code), [Pi Agent](https://github.com/badlogic/pi-mono), and various Python agent frameworks, I noticed that many critical mechanisms are hidden inside complex abstractions or massive codebases. How a model decides to invoke tools, how tool results enter the context, when context gets compacted, and how sessions are persisted and restored—these questions are difficult to truly understand just by using a framework.
+
+With learning and hands-on practice as the goal, I set out to build my own coding agent from the ground up. The project draws on proven ideas from Claude Code and Pi Agent, while reorganizing the code and making engineering trade-offs based on my own understanding. Through this process, I want to verify whether a coding agent's core execution pipeline can be cleanly implemented without heavy frameworks, tested step by step, and ultimately put to use in real-world programming.
+
+KoiAgent is also an ongoing engineering experiment. Through real-world usage and benchmark testing, we continuously uncover issues, validate solutions, and refine the implementation—gradually shaping a clean and reliable coding agent architecture.
 
 ### Key Features
 

@@ -20,9 +20,13 @@
 
 ### 设计初衷
 
-目前主流的开源 Coding Agent 大多来自 TypeScript 生态，纯 Python 实现相对偏少；而选择 Python 的项目大多直接套用 LangChain / LangGraph 等重型编排框架——框架成了黑盒，底层的上下文管理、工具调度与容错取舍往往来不及亲自验证。
+我开始做 KoiAgent，并不是为了简单复刻某个现成的 Coding Agent，也不是为了堆积更多功能。
 
-为了深入学习 [Claude Code](https://github.com/anthropics/claude-code)、[Pi Agent](https://github.com/badlogic/pi-mono) 等经典 Agent Harness 的设计思想，我与 AI 结对从零独立实现了 **KoiAgent**：不依赖任何重型 Agent 框架，亲手将 ReAct 循环、上下文压缩、工具并发、异常自愈与跨会话长期记忆逐一实现并验证。
+在接触 [Claude Code](https://github.com/anthropics/claude-code)、[Pi Agent](https://github.com/badlogic/pi-mono) 以及各种 Python Agent 框架的过程中，我发现很多关键机制通常被隐藏在复杂的框架或庞大的工程结构中。模型是如何决定调用工具的，工具结果如何进入上下文，上下文什么时候压缩，会话如何保存和恢复，这些问题很难通过直接使用框架真正理解。
+
+因此，我希望以学习和实践为目的，从底层亲自实现一个属于自己的 Coding Agent。这个项目会参考 Claude Code 和 Pi Agent 中经过验证的设计，但会根据自己的理解重新组织代码和做出取舍。通过这个过程，我想验证一个 Coding Agent 的核心运行链路能否在不依赖重型框架的情况下被清晰实现、逐步测试，并最终用于真实的编程工作。
+
+KoiAgent 也是一个持续演进的工程实验。我们会在实际使用和测试中不断发现问题、验证方案并改进实现，逐步形成一套清晰、可靠的 Coding Agent 架构。
 
 ### 核心特性
 
