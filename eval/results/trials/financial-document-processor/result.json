@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "e1756463-fa8c-48c0-af14-79668e177100",
+  "task_name": "financial-document-processor",
+  "trial_name": "financial-document-processor__98fuixE",
+  "trial_uri": "jobs/2026-12-21__21-23-45/financial-document-processor__98fuixE",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "financial-document-processor"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "e8ee9e8948d949d0abe46d431736d1cf04e8aab76d98fc9c819fb26960ab1352",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "financial-document-processor",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "financial-document-processor__98fuixE",
+    "trials_dir": "jobs/2026-12-21__21-23-45",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "d7e6bed7-c9e5-4eb8-a224-ba327f29db51",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 442550,
+    "n_cache_tokens": 425216,
+    "n_output_tokens": 16216,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 33,
+      "errors": 0,
+      "elapsed_seconds": 286.92,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": null,
+  "started_at": "2026-12-21T13:24:00.414523Z",
+  "finished_at": "2026-12-21T13:30:34.576785Z",
+  "environment_setup": {
+    "started_at": "2026-12-21T13:24:00.486857Z",
+    "finished_at": "2026-12-21T13:24:56.050381Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-21T13:24:56.050453Z",
+    "finished_at": "2026-12-21T13:24:56.050509Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-21T13:24:56.050583Z",
+    "finished_at": "2026-12-21T13:29:42.992516Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-21T13:29:43.350791Z",
+    "finished_at": "2026-12-21T13:30:23.928020Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "1071ea5d-1865-483c-97fd-365242f018a2",
+  "task_name": "path-tracing",
+  "trial_name": "path-tracing__CzuU3XE",
+  "trial_uri": "jobs/2026-12-27__09-18-32/path-tracing__CzuU3XE",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "path-tracing"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "0ec335461e9b3b43ab8ba2d74f162bafba5e9e41b7efa3b4deb70dccdc21f334",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "path-tracing",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "path-tracing__CzuU3XE",
+    "trials_dir": "jobs/2026-12-27__09-18-32",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "30b3b486-4bc8-4387-8758-94bdfcdfacd6",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 291596,
+    "n_cache_tokens": 258816,
+    "n_output_tokens": 21699,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 14,
+      "errors": 0,
+      "elapsed_seconds": 83.73,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": null,
+  "started_at": "2026-12-27T01:18:41.106575Z",
+  "finished_at": "2026-12-27T01:21:58.676714Z",
+  "environment_setup": {
+    "started_at": "2026-12-27T01:18:41.133563Z",
+    "finished_at": "2026-12-27T01:19:33.498276Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-27T01:19:33.498345Z",
+    "finished_at": "2026-12-27T01:19:33.498866Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-27T01:19:33.499280Z",
+    "finished_at": "2026-12-27T01:20:57.226660Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-27T01:20:57.520865Z",
+    "finished_at": "2026-12-27T01:21:48.090688Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

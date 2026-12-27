@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "0a3357f1-7b2f-44a8-afa4-8baa6a2b009a",
+  "task_name": "custom-memory-heap-crash",
+  "trial_name": "custom-memory-heap-crash__oB8qe6D",
+  "trial_uri": "jobs/2026-12-15__09-06-24/custom-memory-heap-crash__oB8qe6D",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "custom-memory-heap-crash"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "fba0e3be977223b1f8c182da8411663258f83b3563dd5dcd12beae87762ccabf",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "custom-memory-heap-crash",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "custom-memory-heap-crash__oB8qe6D",
+    "trials_dir": "jobs/2026-12-15__09-06-24",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "2e2d7eda-2ea2-4b61-97b6-d8518b970b10",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 218346,
+    "n_cache_tokens": 201344,
+    "n_output_tokens": 7031,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 20,
+      "errors": 0,
+      "elapsed_seconds": 62.15,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": null,
+  "started_at": "2026-12-15T01:06:28.226604Z",
+  "finished_at": "2026-12-15T01:08:16.892869Z",
+  "environment_setup": {
+    "started_at": "2026-12-15T01:06:28.296199Z",
+    "finished_at": "2026-12-15T01:06:29.480948Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-15T01:06:29.480981Z",
+    "finished_at": "2026-12-15T01:06:29.481008Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-15T01:06:29.481078Z",
+    "finished_at": "2026-12-15T01:07:31.632548Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-15T01:07:31.987652Z",
+    "finished_at": "2026-12-15T01:08:06.335974Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "609134c3-3825-4917-9625-34642fd9614c",
+  "task_name": "mteb-retrieve",
+  "trial_name": "mteb-retrieve__T74kMCV",
+  "trial_uri": "jobs/2026-12-27__16-40-50/mteb-retrieve__T74kMCV",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "mteb-retrieve"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "c9b88a67c599defd76f11c87dc596dbfd16e2e3ea1e40d1abec4033db888473f",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "mteb-retrieve",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "mteb-retrieve__T74kMCV",
+    "trials_dir": "jobs/2026-12-27__16-40-50",
+    "install_only": false,
+    "timeout_multiplier": 2.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "5a1b41a9-8f40-43c8-84e6-294becfb7449",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": null,
+  "verifier_result": null,
+  "verifier_environment_mode": "shared",
+  "exception_info": {
+    "exception_type": "CancelledError",
+    "exception_message": "",
+    "exception_traceback": "Traceback (most recent call last):\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/trial.py\", line 614, in run\n    await self._prepare()\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/trial.py\", line 657, in _prepare\n    await self._setup_agent_environment()\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1895, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1901, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"<python-env>/lib/python3.13/asyncio/tasks.py\", line 514, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"<python-env>/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 1134, in start\n    await self._run_docker_compose_command([\"up\", *runtime.up_args])\n  File \"<python-env>/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 801, in _run_docker_compose_command\n    result = await self._collect_buffered_output(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n    )\n    ^\n  File \"<python-env>/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 831, in _collect_buffered_output\n    stdout_bytes, stderr_bytes = await process.communicate(input=stdin_data)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python-env>/lib/python3.13/asyncio/subprocess.py\", line 201, in communicate\n    stdin, stdout, stderr = await tasks.gather(stdin, stdout, stderr)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python-env>/lib/python3.13/asyncio/subprocess.py\", line 181, in _read_stream\n    output = await stream.read()\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<python-env>/lib/python3.13/asyncio/streams.py\", line 723, in read\n    block = await self.read(self._limit)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python-env>/lib/python3.13/asyncio/streams.py\", line 730, in read\n    await self._wait_for_data('read')\n  File \"<python-env>/lib/python3.13/asyncio/streams.py\", line 539, in _wait_for_data\n    await self._waiter\nasyncio.exceptions.CancelledError\n",
+    "occurred_at": "2026-12-27T09:15:25.581171Z",
+    "policy": {
+      "should_retry": false,
+      "should_grade": false,
+      "has_valid_reward": false
+    }
+  },
+  "started_at": "2026-12-27T09:00:55.728308Z",
+  "finished_at": "2026-12-27T09:15:25.849275Z",
+  "environment_setup": {
+    "started_at": "2026-12-27T09:00:55.730471Z",
+    "finished_at": "2026-12-27T09:15:25.577812Z"
+  },
+  "agent_setup": null,
+  "agent_execution": null,
+  "verifier": null,
+  "step_results": null,
+  "reward_valid": false
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "10b9d1c1-d24d-443e-9f34-2889008395cc",
+  "task_name": "nginx-request-logging",
+  "trial_name": "nginx-request-logging__95vLiH4",
+  "trial_uri": "jobs/2026-12-26__14-31-15/nginx-request-logging__95vLiH4",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "nginx-request-logging"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "86a8bd681301002456da831adfae62fa7a538e8187d654e11335e92b81b0c2b3",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "nginx-request-logging",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "nginx-request-logging__95vLiH4",
+    "trials_dir": "jobs/2026-12-26__14-31-15",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "ac1928ce-45bb-44fa-ab57-898a0f10aef1",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 65011,
+    "n_cache_tokens": 59520,
+    "n_output_tokens": 2419,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 15,
+      "errors": 0,
+      "elapsed_seconds": 63.06,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": null,
+  "started_at": "2026-12-26T06:31:24.218364Z",
+  "finished_at": "2026-12-26T06:33:37.748119Z",
+  "environment_setup": {
+    "started_at": "2026-12-26T06:31:24.358442Z",
+    "finished_at": "2026-12-26T06:31:53.914182Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-26T06:31:53.914251Z",
+    "finished_at": "2026-12-26T06:31:53.914311Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-26T06:31:53.914389Z",
+    "finished_at": "2026-12-26T06:32:56.982361Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-26T06:32:57.344139Z",
+    "finished_at": "2026-12-26T06:33:27.324176Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

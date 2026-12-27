@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "d08eb217-4022-4405-8e32-07d4e9620150",
+  "task_name": "winning-avg-corewars",
+  "trial_name": "winning-avg-corewars__LnJFcxf",
+  "trial_uri": "jobs/2026-12-27__13-02-33/winning-avg-corewars__LnJFcxf",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "winning-avg-corewars"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "693d17797b3d2920f9f0316b3f758aee6b228e816c78bab22b75eae684853f13",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "winning-avg-corewars",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "winning-avg-corewars__LnJFcxf",
+    "trials_dir": "jobs/2026-12-27__13-02-33",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "99cf165c-5e37-43e8-b872-ea8e69f84f14",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 44024678,
+    "n_cache_tokens": 43910016,
+    "n_output_tokens": 407520,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 201,
+      "errors": 1,
+      "elapsed_seconds": 2477.44,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": null,
+  "started_at": "2026-12-27T05:11:08.633110Z",
+  "finished_at": "2026-12-27T05:54:52.160684Z",
+  "environment_setup": {
+    "started_at": "2026-12-27T05:11:08.636076Z",
+    "finished_at": "2026-12-27T05:11:49.954424Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-27T05:11:49.954545Z",
+    "finished_at": "2026-12-27T05:11:49.954625Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-27T05:11:49.954835Z",
+    "finished_at": "2026-12-27T05:53:07.337572Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-27T05:53:07.622560Z",
+    "finished_at": "2026-12-27T05:54:41.706619Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

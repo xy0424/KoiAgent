@@ -10,6 +10,7 @@ __pycache__/
 config/agent.toml
 .koi_agent/
 .my_code_agent/
+jobs/
 
 # IDE & OS metadata
 .idea/

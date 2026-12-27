@@ -40,6 +40,8 @@ class OpenAICompatibleProvider(Provider):
             options["temperature"] = self._config.temperature
         if self._config.max_tokens is not None:
             options["max_tokens"] = self._config.max_tokens
+        if self._config.extra_body:
+            options["extra_body"] = dict(self._config.extra_body)
         return options
 
     def _stream_request_options(
@@ -108,7 +110,11 @@ class OpenAICompatibleProvider(Provider):
         output_tokens = int(getattr(usage, "completion_tokens", 0) or 0)
         total_tokens = int(getattr(usage, "total_tokens", 0) or 0)
         details = getattr(usage, "prompt_tokens_details", None)
-        cached_tokens = int(getattr(details, "cached_tokens", 0) or 0) if details else 0
+        cached_tokens = int(
+            (getattr(details, "cached_tokens", 0) if details else 0)
+            or getattr(usage, "prompt_cache_hit_tokens", 0)
+            or 0
+        )
         return {
             "input_tokens": input_tokens,
             "output_tokens": output_tokens,

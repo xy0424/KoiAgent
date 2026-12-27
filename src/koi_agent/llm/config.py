@@ -23,6 +23,7 @@ class LLMConfig(BaseModel):
     max_retries: int = Field(default=2, ge=0)
     temperature: float | None = Field(default=None, ge=0.0, le=2.0)
     max_tokens: int | None = Field(default=None, gt=0)
+    extra_body: dict[str, Any] | None = None
 
     model_config = ConfigDict(frozen=True)
 

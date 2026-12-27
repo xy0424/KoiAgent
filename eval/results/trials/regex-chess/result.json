@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "6dfcd568-df88-4613-804c-9604395d2253",
+  "task_name": "regex-chess",
+  "trial_name": "regex-chess__n7Wux6C",
+  "trial_uri": "jobs/2026-12-27__09-40-11/regex-chess__n7Wux6C",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "regex-chess"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "166af5ebdc4a297de26bf4390f3c9a222238ac47218a665fcb1fb3110a1ac0f1",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "regex-chess",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "regex-chess__n7Wux6C",
+    "trials_dir": "jobs/2026-12-27__09-40-11",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "4f6735fd-8b90-4c24-a30e-b74cce789926",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 2490952,
+    "n_cache_tokens": 2463488,
+    "n_output_tokens": 132294,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 45,
+      "errors": 0,
+      "elapsed_seconds": 1288.5,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": {
+    "exception_type": "AttributeError",
+    "exception_message": "'_UsageTrackingLLM' object has no attribute 'achat'",
+    "exception_traceback": "Traceback (most recent call last):\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n    ...<5 lines>...\n    )\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/trial.py\", line 800, in _run_agent_phase\n    await wait_for_real_time(\n    ...<6 lines>...\n    )\n  File \"<python-env>/lib/python3.13/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \"<repo>/eval/agent.py\", line 183, in run\n    async for event in agent.answer(instruction):\n    ...<8 lines>...\n            error_count += 1\n  File \"<repo>/src/koi_agent/agent/core.py\", line 83, in answer\n    await self.context.prepare(request_messages, tools=tool_schemas)\n  File \"<repo>/src/koi_agent/context/manager.py\", line 120, in prepare\n    summary = await self._summarize(messages_to_summarize)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/src/koi_agent/context/manager.py\", line 271, in _summarize\n    response = await self._llm.achat(\n                     ^^^^^^^^^^^^^^^\nAttributeError: '_UsageTrackingLLM' object has no attribute 'achat'\n",
+    "occurred_at": "2026-12-27T02:20:52.512908Z",
+    "policy": {
+      "should_retry": true,
+      "should_grade": true,
+      "has_valid_reward": true
+    }
+  },
+  "started_at": "2026-12-27T01:59:15.761691Z",
+  "finished_at": "2026-12-27T02:26:00.536369Z",
+  "environment_setup": {
+    "started_at": "2026-12-27T01:59:15.764074Z",
+    "finished_at": "2026-12-27T01:59:24.004489Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-27T01:59:24.004527Z",
+    "finished_at": "2026-12-27T01:59:24.004566Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-27T01:59:24.004635Z",
+    "finished_at": "2026-12-27T02:20:52.489516Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-27T02:20:52.847442Z",
+    "finished_at": "2026-12-27T02:25:49.899950Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

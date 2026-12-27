@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "eb8cc4b5-28d8-4c8c-b471-0d95659c72c5",
+  "task_name": "filter-js-from-html",
+  "trial_name": "filter-js-from-html__f9L3yjP",
+  "trial_uri": "jobs/2026-12-21__21-23-45/filter-js-from-html__f9L3yjP",
+  "task_id": {
+    "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+    "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "path": "filter-js-from-html"
+  },
+  "source": "terminal-bench",
+  "task_checksum": "885bb73e2797a54d5de860c25f481b5a60e2b91c0de30acaca9560603e9e1ff8",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "filter-js-from-html",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "terminal-bench"
+    },
+    "trial_name": "filter-js-from-html__f9L3yjP",
+    "trials_dir": "jobs/2026-12-21__21-23-45",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "eval.agent:KoiHarborAgent",
+      "import_path": null,
+      "model_name": "deepseek/deepseek-flash",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "d7e6bed7-c9e5-4eb8-a224-ba327f29db51",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "koi-agent",
+    "version": "0.1.0",
+    "model_info": {
+      "name": "deepseek-flash",
+      "provider": "deepseek"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 1408251,
+    "n_cache_tokens": 1395072,
+    "n_output_tokens": 71292,
+    "cost_usd": null,
+    "model_usage": null,
+    "rollout_details": null,
+    "metadata": {
+      "tool_calls": 29,
+      "errors": 0,
+      "elapsed_seconds": 386.16,
+      "container_cwd": "/app"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "verifier_environment_mode": "shared",
+  "exception_info": null,
+  "started_at": "2026-12-21T13:24:00.380543Z",
+  "finished_at": "2026-12-21T13:46:03.515571Z",
+  "environment_setup": {
+    "started_at": "2026-12-21T13:24:00.420771Z",
+    "finished_at": "2026-12-21T13:26:36.770347Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-21T13:26:36.770382Z",
+    "finished_at": "2026-12-21T13:26:36.770425Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-21T13:26:36.770489Z",
+    "finished_at": "2026-12-21T13:33:02.928986Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-21T13:33:03.288749Z",
+    "finished_at": "2026-12-21T13:45:51.937720Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}
